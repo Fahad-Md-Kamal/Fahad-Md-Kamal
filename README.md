@@ -39,9 +39,9 @@ Case studies on my [portfolio](https://fahad-md-kamal.github.io/): an omnichanne
 
 ### GitHub activity
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Fahad-Md-Kamal&show_icons=true&theme=transparent&hide_border=true&title_color=d31766&icon_color=d5340b&text_color=6b7280&count_private=true&rank_icon=github" alt="GitHub stats" height="170"/>
-  <img src="https://streak-stats.demolab.com?user=Fahad-Md-Kamal&theme=transparent&hide_border=true&ring=d31766&fire=d5340b&currStreakLabel=d31766&currStreakNum=d31766&sideNums=d31766&sideLabels=6b7280&dates=6b7280&stroke=e5e7eb" alt="Contribution streak" height="170"/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Fahad-Md-Kamal&show_icons=true&theme=transparent&hide_border=true&title_color=d31766&icon_color=d5340b&text_color=6b7280&count_private=true&rank_icon=github" alt="GitHub stats" width="49%"/>
+  <img src="https://streak-stats.demolab.com?user=Fahad-Md-Kamal&theme=transparent&hide_border=true&ring=d31766&fire=d5340b&currStreakLabel=d31766&currStreakNum=d31766&sideNums=d31766&sideLabels=6b7280&dates=6b7280&stroke=e5e7eb" alt="Contribution streak" width="49%"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d5340b,50:d31766,100:9623c7&height=100&section=footer" width="100%" alt=""/>
